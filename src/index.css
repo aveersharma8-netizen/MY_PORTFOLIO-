@@ -3,11 +3,25 @@
 @tailwind utilities;
 
 @layer base {
+  :root {
+    color-scheme: light;
+  }
+
+  html.dark {
+    color-scheme: dark;
+  }
+
   body {
     background-color: #FBFBF9;
     color: #1A1A18;
     font-family: 'Plus Jakarta Sans', sans-serif;
     overflow-x: hidden;
+  }
+
+  html.dark body,
+  .dark body {
+    background-color: #141413;
+    color: #FBFBF9;
   }
 
   h1, h2, h3, .font-editorial {
@@ -16,15 +30,31 @@
   }
 }
 
+/* Theme transition — smooth color changes */
+html.theme-transitioning,
+html.theme-transitioning *,
+html.theme-transitioning *::before,
+html.theme-transitioning *::after {
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease !important;
+}
+
 /* Subtle grain noise background overlay */
 .bg-grain {
   background-image: radial-gradient(rgba(0, 0, 0, 0.03) 1px, transparent 0);
   background-size: 24px 24px;
 }
 
+.dark .bg-grain {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 0);
+}
+
 /* Thin editorial borders */
 .border-editorial {
   border-color: rgba(26, 26, 24, 0.08);
+}
+
+.dark .border-editorial {
+  border-color: rgba(255, 255, 255, 0.08);
 }
 
 .border-editorial-dark {
@@ -43,6 +73,16 @@
   border-radius: 3px;
 }
 ::-webkit-scrollbar-thumb:hover {
+  background: #C8321A;
+}
+
+.dark ::-webkit-scrollbar-track {
+  background: #1E1E1D;
+}
+.dark ::-webkit-scrollbar-thumb {
+  background: #3A3A38;
+}
+.dark ::-webkit-scrollbar-thumb:hover {
   background: #C8321A;
 }
 

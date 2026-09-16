@@ -95,23 +95,23 @@ export const WouldYouRatherGame: React.FC = () => {
   };
 
   return (
-    <div className="bg-canvas border-2 border-ink rounded-3xl p-6 sm:p-10 shadow-card relative overflow-hidden">
+    <div className="bg-canvas dark:bg-canvas-dark border-2 border-ink dark:border-border-dark rounded-3xl p-6 sm:p-10 shadow-card dark:shadow-none relative overflow-hidden">
       {/* Decorative Badge */}
-      <div className="flex items-center justify-between border-b border-editorial pb-6 mb-6">
+      <div className="flex items-center justify-between border-b border-editorial dark:border-border-dark pb-6 mb-6">
         <div className="flex items-center space-x-2 text-vermilion">
           <Flame size={20} className="animate-bounce" />
-          <span className="font-editorial font-bold text-lg text-ink">
+          <span className="font-editorial font-bold text-lg text-ink dark:text-canvas">
             Would You Rather — Roasting Engine
           </span>
         </div>
-        <div className="font-mono text-xs bg-surface px-3 py-1 rounded-full text-ink-muted border border-border-subtle">
+        <div className="font-mono text-xs bg-surface dark:bg-surface-dark px-3 py-1 rounded-full text-ink-muted border border-border-subtle dark:border-border-dark">
           {!isFinished ? `Scenario ${currentIndex + 1} of ${scenarios.length}` : 'Roast Complete'}
         </div>
       </div>
 
       {!isFinished ? (
         <div>
-          <h4 className="font-editorial text-xl sm:text-2xl font-bold text-ink mb-6 text-center">
+          <h4 className="font-editorial text-xl sm:text-2xl font-bold text-ink dark:text-canvas mb-6 text-center">
             Pick your poison:
           </h4>
 
@@ -122,28 +122,28 @@ export const WouldYouRatherGame: React.FC = () => {
               disabled={!!selectedOption}
               className={`p-6 rounded-2xl text-left border-2 transition-all duration-300 flex flex-col justify-between ${
                 selectedOption === 'A'
-                  ? 'border-vermilion bg-vermilion/5 ring-2 ring-vermilion/20'
+                  ? 'border-vermilion bg-vermilion/5 dark:bg-vermilion/10 ring-2 ring-vermilion/20'
                   : selectedOption === 'B'
-                  ? 'border-border-subtle opacity-50 bg-surface'
-                  : 'border-editorial bg-surface hover:border-ink hover:bg-canvas shadow-subtle'
+                  ? 'border-border-subtle dark:border-border-dark opacity-50 bg-surface dark:bg-surface-dark'
+                  : 'border-editorial dark:border-border-dark bg-surface dark:bg-surface-dark hover:border-ink dark:hover:border-canvas hover:bg-canvas dark:hover:bg-surface-dark-hover shadow-subtle'
               }`}
             >
               <div>
                 <span className="font-mono text-xs font-bold text-vermilion uppercase tracking-wider block mb-2">
                   Option A
                 </span>
-                <p className="font-sans font-semibold text-ink text-base sm:text-lg leading-snug">
+                <p className="font-sans font-semibold text-ink dark:text-canvas text-base sm:text-lg leading-snug">
                   {currentScenario.optionA}
                 </p>
               </div>
 
               {selectedOption && (
-                <div className="mt-4 pt-4 border-t border-border-subtle animate-fadeIn">
-                  <div className="flex items-center justify-between font-mono text-xs font-bold text-ink mb-1">
+                <div className="mt-4 pt-4 border-t border-border-subtle dark:border-border-dark animate-fadeIn">
+                  <div className="flex items-center justify-between font-mono text-xs font-bold text-ink dark:text-canvas mb-1">
                     <span>Community Votes</span>
                     <span>{currentScenario.votesA}%</span>
                   </div>
-                  <div className="w-full bg-surface-hover h-2 rounded-full overflow-hidden">
+                  <div className="w-full bg-surface-hover dark:bg-canvas h-2 rounded-full overflow-hidden">
                     <div 
                       className="bg-vermilion h-full transition-all duration-500" 
                       style={{ width: `${currentScenario.votesA}%` }} 
@@ -159,28 +159,28 @@ export const WouldYouRatherGame: React.FC = () => {
               disabled={!!selectedOption}
               className={`p-6 rounded-2xl text-left border-2 transition-all duration-300 flex flex-col justify-between ${
                 selectedOption === 'B'
-                  ? 'border-vermilion bg-vermilion/5 ring-2 ring-vermilion/20'
+                  ? 'border-vermilion bg-vermilion/5 dark:bg-vermilion/10 ring-2 ring-vermilion/20'
                   : selectedOption === 'A'
-                  ? 'border-border-subtle opacity-50 bg-surface'
-                  : 'border-editorial bg-surface hover:border-ink hover:bg-canvas shadow-subtle'
+                  ? 'border-border-subtle dark:border-border-dark opacity-50 bg-surface dark:bg-surface-dark'
+                  : 'border-editorial dark:border-border-dark bg-surface dark:bg-surface-dark hover:border-ink dark:hover:border-canvas hover:bg-canvas dark:hover:bg-surface-dark-hover shadow-subtle'
               }`}
             >
               <div>
-                <span className="font-mono text-xs font-bold text-amber-600 uppercase tracking-wider block mb-2">
+                <span className="font-mono text-xs font-bold text-amber-600 dark:text-amber-400 uppercase tracking-wider block mb-2">
                   Option B
                 </span>
-                <p className="font-sans font-semibold text-ink text-base sm:text-lg leading-snug">
+                <p className="font-sans font-semibold text-ink dark:text-canvas text-base sm:text-lg leading-snug">
                   {currentScenario.optionB}
                 </p>
               </div>
 
               {selectedOption && (
-                <div className="mt-4 pt-4 border-t border-border-subtle animate-fadeIn">
-                  <div className="flex items-center justify-between font-mono text-xs font-bold text-ink mb-1">
+                <div className="mt-4 pt-4 border-t border-border-subtle dark:border-border-dark animate-fadeIn">
+                  <div className="flex items-center justify-between font-mono text-xs font-bold text-ink dark:text-canvas mb-1">
                     <span>Community Votes</span>
                     <span>{currentScenario.votesB}%</span>
                   </div>
-                  <div className="w-full bg-surface-hover h-2 rounded-full overflow-hidden">
+                  <div className="w-full bg-surface-hover dark:bg-canvas h-2 rounded-full overflow-hidden">
                     <div 
                       className="bg-amber-600 h-full transition-all duration-500" 
                       style={{ width: `${currentScenario.votesB}%` }} 
@@ -193,13 +193,13 @@ export const WouldYouRatherGame: React.FC = () => {
 
           {/* AI Roast Output Banner */}
           {selectedOption && (
-            <div className="p-5 rounded-2xl bg-surface border border-vermilion/30 text-ink mb-6 animate-fadeIn flex items-start space-x-3">
+            <div className="p-5 rounded-2xl bg-surface dark:bg-surface-dark border border-vermilion/30 text-ink dark:text-canvas mb-6 animate-fadeIn flex items-start space-x-3">
               <Sparkles className="w-5 h-5 text-vermilion flex-shrink-0 mt-0.5" />
               <div>
                 <span className="font-mono text-xs font-bold text-vermilion uppercase tracking-wider block">
                   AI Verdict & Roast:
                 </span>
-                <p className="text-sm font-sans font-medium text-ink mt-1">
+                <p className="text-sm font-sans font-medium text-ink dark:text-canvas mt-1">
                   {selectedOption === 'A' ? currentScenario.roastA : currentScenario.roastB}
                 </p>
               </div>
@@ -211,7 +211,7 @@ export const WouldYouRatherGame: React.FC = () => {
             <div className="flex justify-end">
               <button
                 onClick={handleNext}
-                className="px-6 py-3 rounded-full bg-ink text-canvas font-mono text-xs font-bold hover:bg-vermilion transition-colors duration-200 flex items-center space-x-2"
+                className="px-6 py-3 rounded-full bg-ink dark:bg-canvas text-canvas dark:text-ink font-mono text-xs font-bold hover:bg-vermilion dark:hover:bg-vermilion dark:hover:text-canvas transition-colors duration-200 flex items-center space-x-2"
               >
                 <span>{currentIndex < scenarios.length - 1 ? 'Next Scenario →' : 'See Final Roast Verdict →'}</span>
               </button>
@@ -225,15 +225,15 @@ export const WouldYouRatherGame: React.FC = () => {
             <Trophy size={32} />
           </div>
 
-          <h3 className="font-editorial text-3xl font-bold text-ink">
+          <h3 className="font-editorial text-3xl font-bold text-ink dark:text-canvas">
             You Survived the Roasting Game!
           </h3>
 
-          <div className="p-6 rounded-2xl bg-surface border border-editorial max-w-xl mx-auto text-left">
+          <div className="p-6 rounded-2xl bg-surface dark:bg-surface-dark border border-editorial dark:border-border-dark max-w-xl mx-auto text-left">
             <span className="font-mono text-xs font-bold text-vermilion uppercase tracking-wider block mb-2">
               Final Personality Evaluation:
             </span>
-            <p className="font-sans text-base font-medium text-ink leading-relaxed">
+            <p className="font-sans text-base font-medium text-ink dark:text-canvas leading-relaxed">
               {calculateOverallRoast()}
             </p>
           </div>
@@ -241,7 +241,7 @@ export const WouldYouRatherGame: React.FC = () => {
           <div className="pt-4">
             <button
               onClick={handleReset}
-              className="inline-flex items-center space-x-2 px-6 py-3 rounded-full bg-ink text-canvas font-mono text-xs font-bold hover:bg-vermilion transition-colors duration-200"
+              className="inline-flex items-center space-x-2 px-6 py-3 rounded-full bg-ink dark:bg-canvas text-canvas dark:text-ink font-mono text-xs font-bold hover:bg-vermilion dark:hover:bg-vermilion dark:hover:text-canvas transition-colors duration-200"
             >
               <RefreshCw size={14} />
               <span>Play Again</span>

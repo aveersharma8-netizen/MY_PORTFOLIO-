@@ -7,14 +7,33 @@
     <title>Aveer Sharma — AI Generalist · Developer · Builder</title>
     <meta name="description" content="Personal portfolio of Aveer Sharma — AI Generalist, Developer, and Builder combining AI, software, hardware, IoT, and product thinking to build things worth using." />
     
+    <meta name="theme-color" content="#FBFBF9" id="theme-color-meta" />
+    
+    <!-- Prevent Theme Flash (FOUC) -->
+    <script>
+      (function() {
+        try {
+          const savedTheme = localStorage.getItem('theme');
+          const systemDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+          if (savedTheme === 'dark' || (!savedTheme && systemDark)) {
+            document.documentElement.classList.add('dark');
+            const meta = document.getElementById('theme-color-meta');
+            if (meta) meta.setAttribute('content', '#141413');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+    
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@500;600;700;800&display=swap" rel="stylesheet">
-    <script type="module" crossorigin src="/assets/index-D0ihlG3j.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-B0fdPQkz.css">
+    <script type="module" crossorigin src="/assets/index-mfgFVb2w.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-D7fBi7_C.css">
   </head>
-  <body class="bg-canvas text-ink antialiased selection:bg-vermilion selection:text-white min-h-screen">
+  <body class="bg-canvas dark:bg-canvas-dark text-ink dark:text-canvas antialiased selection:bg-vermilion selection:text-white min-h-screen">
     <div id="root"></div>
   </body>
 </html>

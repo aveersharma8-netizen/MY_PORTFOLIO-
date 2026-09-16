@@ -16,14 +16,14 @@ export const Work: React.FC = () => {
   return (
     <div className="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 space-y-12">
       {/* Header */}
-      <div className="space-y-4 border-b border-editorial pb-8">
+      <div className="space-y-4 border-b border-editorial dark:border-border-dark pb-8">
         <span className="font-mono text-xs uppercase tracking-widest text-vermilion font-bold">
           Project Archive & Proof
         </span>
-        <h1 className="font-editorial text-4xl sm:text-6xl font-extrabold text-ink tracking-tight">
+        <h1 className="font-editorial text-4xl sm:text-6xl font-extrabold text-ink dark:text-canvas tracking-tight">
           Selected Work
         </h1>
-        <p className="font-sans text-base sm:text-lg text-ink-secondary max-w-2xl leading-relaxed">
+        <p className="font-sans text-base sm:text-lg text-ink-secondary dark:text-ink-muted max-w-2xl leading-relaxed">
           A comprehensive collection of software applications, artificial intelligence implementations, on-device SLMs, and IoT hardware prototypes. All statuses represented honestly.
         </p>
       </div>
@@ -34,8 +34,8 @@ export const Work: React.FC = () => {
           onClick={() => setActiveFilter('All')}
           className={`px-4 py-2 rounded-full font-mono text-xs font-medium transition-all duration-200 ${
             activeFilter === 'All'
-              ? 'bg-ink text-canvas shadow-sm'
-              : 'bg-surface text-ink-secondary hover:text-ink hover:bg-surface-hover border border-border-subtle'
+              ? 'bg-ink dark:bg-canvas text-canvas dark:text-ink shadow-sm'
+              : 'bg-surface dark:bg-surface-dark text-ink-secondary dark:text-ink-muted hover:text-ink dark:hover:text-canvas hover:bg-surface-hover dark:hover:bg-surface-dark-hover border border-border-subtle dark:border-border-dark'
           }`}
         >
           All Projects ({projects.length})
@@ -45,8 +45,8 @@ export const Work: React.FC = () => {
           onClick={() => setActiveFilter('AI & Software')}
           className={`inline-flex items-center space-x-1.5 px-4 py-2 rounded-full font-mono text-xs font-medium transition-all duration-200 ${
             activeFilter === 'AI & Software'
-              ? 'bg-ink text-canvas shadow-sm'
-              : 'bg-surface text-ink-secondary hover:text-ink hover:bg-surface-hover border border-border-subtle'
+              ? 'bg-ink dark:bg-canvas text-canvas dark:text-ink shadow-sm'
+              : 'bg-surface dark:bg-surface-dark text-ink-secondary dark:text-ink-muted hover:text-ink dark:hover:text-canvas hover:bg-surface-hover dark:hover:bg-surface-dark-hover border border-border-subtle dark:border-border-dark'
           }`}
         >
           <Code2 size={13} />
@@ -57,8 +57,8 @@ export const Work: React.FC = () => {
           onClick={() => setActiveFilter('IoT & Hardware')}
           className={`inline-flex items-center space-x-1.5 px-4 py-2 rounded-full font-mono text-xs font-medium transition-all duration-200 ${
             activeFilter === 'IoT & Hardware'
-              ? 'bg-ink text-canvas shadow-sm'
-              : 'bg-surface text-ink-secondary hover:text-ink hover:bg-surface-hover border border-border-subtle'
+              ? 'bg-ink dark:bg-canvas text-canvas dark:text-ink shadow-sm'
+              : 'bg-surface dark:bg-surface-dark text-ink-secondary dark:text-ink-muted hover:text-ink dark:hover:text-canvas hover:bg-surface-hover dark:hover:bg-surface-dark-hover border border-border-subtle dark:border-border-dark'
           }`}
         >
           <Cpu size={13} />
@@ -69,8 +69,8 @@ export const Work: React.FC = () => {
           onClick={() => setActiveFilter('Games')}
           className={`inline-flex items-center space-x-1.5 px-4 py-2 rounded-full font-mono text-xs font-medium transition-all duration-200 ${
             activeFilter === 'Games'
-              ? 'bg-ink text-canvas shadow-sm'
-              : 'bg-surface text-ink-secondary hover:text-ink hover:bg-surface-hover border border-border-subtle'
+              ? 'bg-ink dark:bg-canvas text-canvas dark:text-ink shadow-sm'
+              : 'bg-surface dark:bg-surface-dark text-ink-secondary dark:text-ink-muted hover:text-ink dark:hover:text-canvas hover:bg-surface-hover dark:hover:bg-surface-dark-hover border border-border-subtle dark:border-border-dark'
           }`}
         >
           <Gamepad2 size={13} />
