@@ -40,7 +40,7 @@ export const Home: React.FC = () => {
                 I build things worth using.
               </p>
               <p className="font-sans text-base sm:text-lg text-ink-secondary dark:text-ink-muted leading-relaxed">
-                Class 11 builder combining artificial intelligence, software engineering, hardware, and product design to solve real problems and build functional projects.
+                High school developer combining artificial intelligence, software engineering, hardware, and product design to solve real problems and build functional projects.
               </p>
             </div>
 
@@ -122,7 +122,7 @@ export const Home: React.FC = () => {
                 Competition Proof & Standings
               </span>
               <h2 className="font-editorial text-2xl font-bold text-ink dark:text-canvas mt-1">
-                Verified Evidence
+                Awards &amp; Recognitions
               </h2>
             </div>
             <NavLink
@@ -169,7 +169,7 @@ export const Home: React.FC = () => {
             <span className="font-mono text-xs uppercase tracking-wider text-ink-muted block mb-1">
               Featured Case Studies
             </span>
-            <h2 className="font-editorial text-3xl sm:text-4xl font-extrabold text-ink dark:text-canvas">
+            <h2 className="font-editorial text-3xl sm:text-4xl font-bold text-ink dark:text-canvas">
               Selected Work
             </h2>
           </div>
@@ -230,7 +230,7 @@ export const Home: React.FC = () => {
         </div>
       </section>
 
-      {/* PERSONALITY CALLOUT: "I DON'T ONLY BUILD SERIOUS STUFF" */}
+      {/* PERSONALITY CALLOUT: "I ALSO BUILD PLAYFUL EXPERIMENTS" */}
       <section className="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
         <div className="bg-surface dark:bg-surface-dark border border-editorial rounded-3xl p-8 sm:p-12 relative overflow-hidden">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
@@ -240,7 +240,7 @@ export const Home: React.FC = () => {
                 <span>Interactive Experience</span>
               </div>
               <h2 className="font-editorial text-3xl sm:text-4xl font-extrabold text-ink dark:text-canvas leading-tight">
-                I don't only build serious stuff.
+                I also build playful experiments.
               </h2>
               <p className="font-sans text-sm sm:text-base text-ink-secondary dark:text-ink-muted leading-relaxed">
                 Great products require engaging user experiences, not just AI algorithms or hardware circuits. I built the <strong className="text-ink dark:text-canvas">Would You Rather — Fully Roasting Game</strong> as a fast-paced, interactive web game.
@@ -272,7 +272,7 @@ export const Home: React.FC = () => {
           <h2 className="font-editorial text-3xl sm:text-5xl font-extrabold text-canvas leading-tight max-w-3xl mx-auto">
             Have something worth building?
           </h2>
-          <p className="font-sans text-sm sm:text-base text-ink-muted max-w-xl mx-auto leading-relaxed">
+          <p className="font-sans text-sm sm:text-base text-ink-muted-on-dark max-w-xl mx-auto leading-relaxed">
             Whether it's an AI product idea, an IoT hardware project, or software collaboration — let me know.
           </p>
           <div className="pt-4 flex flex-wrap justify-center gap-4">

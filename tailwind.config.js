@@ -21,7 +21,10 @@ export default {
         ink: {
           DEFAULT: '#1A1A18',
           secondary: '#5C5B56',
-          muted: '#8C8B84',
+          // Light mode resolves to #6B6A64 (AA on canvas/surface), dark mode to #8C8B84.
+          muted: 'rgb(var(--ink-muted) / <alpha-value>)',
+          // Muted text that always sits on a dark surface (footer, dark preview cards).
+          'muted-on-dark': '#8C8B84',
           light: '#F5F5F0',
         },
         vermilion: {

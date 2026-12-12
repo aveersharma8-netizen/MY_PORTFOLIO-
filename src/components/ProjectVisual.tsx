@@ -37,7 +37,7 @@ export const ProjectVisual: React.FC<ProjectVisualProps> = ({ project }) => {
     case 'offline-app':
       return (
         <div className="bg-canvas-dark text-canvas border border-editorial-dark rounded-xl p-4 sm:p-5 space-y-3 font-mono text-xs">
-          <div className="flex items-center justify-between border-b border-border-dark pb-2 text-ink-muted text-[11px]">
+          <div className="flex items-center justify-between border-b border-border-dark pb-2 text-ink-muted-on-dark text-[11px]">
             <span className="flex items-center space-x-1.5 text-amber-400 font-semibold">
               <WifiOff size={14} />
               <span>OFFLINE MODE ACTIVE</span>
@@ -62,7 +62,7 @@ export const ProjectVisual: React.FC<ProjectVisualProps> = ({ project }) => {
       return (
         <div className="bg-canvas dark:bg-canvas-dark border border-editorial dark:border-border-dark rounded-xl p-4 sm:p-5 space-y-3 font-mono text-xs">
           <div className="flex items-center justify-between border-b border-editorial dark:border-border-dark pb-2 text-ink-muted text-[11px]">
-            <span className="flex items-center space-x-1.5 font-semibold text-sky-600 dark:text-sky-400">
+            <span className="flex items-center space-x-1.5 font-semibold text-sky-700 dark:text-sky-400">
               <ThermometerSnowflake size={14} />
               <span>ESP32 Sensor Telemetry</span>
             </span>
@@ -109,7 +109,7 @@ export const ProjectVisual: React.FC<ProjectVisualProps> = ({ project }) => {
           </div>
           <NavLink
             to="/work/would-you-rather-roast"
-            className="w-full py-2 rounded-lg bg-ink dark:bg-canvas text-canvas dark:text-ink font-mono text-[11px] font-bold hover:bg-vermilion dark:hover:bg-vermilion dark:hover:text-canvas transition-colors duration-200 flex items-center justify-center space-x-1.5"
+            className="w-full py-2 rounded-lg bg-transparent border border-ink/25 dark:border-canvas/25 text-ink dark:text-canvas font-mono text-[11px] font-bold hover:border-vermilion hover:text-vermilion dark:hover:border-vermilion dark:hover:text-vermilion transition-colors duration-200 flex items-center justify-center space-x-1.5"
           >
             <Play size={12} />
             <span>Play the game now →</span>

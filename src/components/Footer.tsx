@@ -17,7 +17,7 @@ export const Footer: React.FC = () => {
                 AVEER SHARMA
               </span>
             </div>
-            <p className="text-sm text-ink-muted max-w-md font-sans">
+            <p className="text-sm text-ink-muted-on-dark max-w-md font-sans">
               AI Generalist · Developer · Builder combining AI, software, hardware, and product design to turn ideas into practical digital experiences.
             </p>
             <div className="pt-2">
@@ -27,7 +27,7 @@ export const Footer: React.FC = () => {
 
           {/* Quick Links Column */}
           <div className="md:col-span-3 space-y-3">
-            <h4 className="font-mono text-xs uppercase tracking-wider text-ink-muted">
+            <h4 className="font-mono text-xs uppercase tracking-wider text-ink-muted-on-dark">
               Navigation
             </h4>
             <ul className="space-y-2 text-sm font-sans">
@@ -56,7 +56,7 @@ export const Footer: React.FC = () => {
 
           {/* Focus Areas Column */}
           <div className="md:col-span-3 space-y-3">
-            <h4 className="font-mono text-xs uppercase tracking-wider text-ink-muted">
+            <h4 className="font-mono text-xs uppercase tracking-wider text-ink-muted-on-dark">
               Core Capabilities
             </h4>
             <ul className="space-y-1.5 text-xs font-mono text-canvas/70">
@@ -69,7 +69,7 @@ export const Footer: React.FC = () => {
         </div>
 
         {/* Bottom bar */}
-        <div className="pt-8 flex flex-col sm:flex-row items-center justify-between text-xs font-mono text-ink-muted space-y-4 sm:space-y-0">
+        <div className="pt-8 flex flex-col sm:flex-row items-center justify-between text-xs font-mono text-ink-muted-on-dark space-y-4 sm:space-y-0">
           <div>
             © {new Date().getFullYear()} Aveer Sharma. All rights reserved.
           </div>
